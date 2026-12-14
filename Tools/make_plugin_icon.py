@@ -94,9 +94,8 @@ def main():
 
     if args.font is None:
         candidates = [
+            os.path.join(hier, "Resources", "ArchivoBlack-Regular.ttf"),
             os.path.join(hier, "Brand", "Typography", "ArchivoBlack-Regular.ttf"),
-            os.path.join(hier, "SNIPSNIP", "Resources", "ArchivoBlack-Regular.ttf"),
-            os.path.join(hier, "BANGBANG", "Resources", "ArchivoBlack-Regular.ttf"),
         ]
         args.font = next((c for c in candidates if os.path.exists(c)), candidates[0])
 
