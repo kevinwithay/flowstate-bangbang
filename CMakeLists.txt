@@ -34,10 +34,15 @@ juce_add_binary_data(BangBangData
 )
 
 # --- plugin -----------------------------------------------------------------
+set(_formats VST3 Standalone)
+if (APPLE)
+    list(APPEND _formats AU)
+endif()
+
 juce_add_plugin(BANGBANG
     PLUGIN_MANUFACTURER_CODE FlSt
     PLUGIN_CODE             BngB
-    FORMATS                 AU VST3 Standalone
+    FORMATS                 ${_formats}
     PRODUCT_NAME            "BANGBANG"
     COMPANY_NAME            "Flowstate Core"
     BUNDLE_ID               com.flowstatedotcore.bangbang

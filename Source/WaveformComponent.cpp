@@ -65,7 +65,7 @@ void WaveformComponent::paint (juce::Graphics& g)
     if (wave.size() < 2)
     {
         g.setColour (juce::Colour (0xff6b8485));
-        g.setFont (juce::Font (juce::FontOptions ("Helvetica Neue", 15.0f, juce::Font::plain)));
+        g.setFont (juce::Font (juce::FontOptions (juce::Font::getDefaultSansSerifFontName(), 15.0f, juce::Font::plain)));
         g.drawText ("Waiting for input...", getLocalBounds(), juce::Justification::centred);
         return;
     }

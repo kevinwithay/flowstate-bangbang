@@ -28,6 +28,11 @@ place of the dry signal.
   the session. With nothing loaded it plays a built-in synthesised hit.
 - **Transient meter** — live score with the threshold tick.
 
+## Formats
+
+AU on macOS; VST3 and Standalone on macOS, Windows and Linux. `.github/workflows/build.yml`
+builds all three on every push.
+
 ## Build
 
 Requires CMake 3.22+, Xcode command line tools and JUCE 8 (the CMakeLists reuses a local JUCE
